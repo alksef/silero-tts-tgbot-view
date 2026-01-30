@@ -1,0 +1,38 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "silero-tts-tgbot-view",
+  "version": "0.1.0",
+  "identifier": "com.silero.tts.tgbot.view",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://localhost:5173",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "Silero TTS TGBot View",
+        "width": 900,
+        "height": 700,
+        "resizable": true,
+        "center": true,
+        "devtools": false
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all",
+    "publisher": "silero-tts-tgbot-view",
+    "category": "Social Networking",
+    "shortDescription": "Telegram voice message client with Silero TTS",
+    "longDescription": "A Telegram client for processing and sending voice messages using Silero text-to-speech technology.",
+    "copyright": "Copyright © 2025",
+    "icon": ["icon.ico"]
+  }
+}

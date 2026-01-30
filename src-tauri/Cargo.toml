@@ -1,0 +1,23 @@
+[package]
+name = "silero-tts-tgbot-view"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-shell = "2"
+tauri-plugin-http = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+grammers-client = "0.8.0"
+grammers-session = "0.8.0"
+grammers-mtsender = "0.8.0"
+grammers-tl-types = "0.8.0"
+tokio = { version = "1.0", features = ["full"] }
+once_cell = "1"
+chrono = "0.4"
+base64 = "0.22"
+uuid = { version = "1.0", features = ["v4", "serde"] }
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
